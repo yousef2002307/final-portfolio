@@ -6,7 +6,7 @@ export default function About({ isJunior = false }) {
   const STATS = [
     { value: '60+', label: 'Projects Built' },
     { value: '15+', label: 'Live Client Products' },
-    { value: isJunior ? '1 to 2' : '2 to 3', label: 'Years Experience' },
+    { value: isJunior ? '1 to 2' : '3', label: 'Years Experience' },
     { value: '50+', label: 'Public Repositories' },
   ];
 
@@ -45,7 +45,7 @@ export default function About({ isJunior = false }) {
             {/* Narrative */}
             <div className="md:col-span-3">
               <p className="text-base leading-relaxed text-slate-300 sm:text-lg">
-                I&apos;m a full-stack web developer with [{isJunior ? '1 to 2' : '2 to 3'}] years of
+                I&apos;m a full-stack web developer with {isJunior ? '1 to 2' : '3'} years of
                 experience and a computer-science graduate. I&apos;ve delivered more than{' '}
                 <span className="text-white">60 projects</span> in web
                 development, including 13+ live products for real clients — from
