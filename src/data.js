@@ -508,7 +508,7 @@ export const experience = [
     id: 'exp-3',
     role: 'Full-Stack Developer',
     company: 'Rar-it Development & Design',
-    period: 'May 2025 - July 2026',
+    period: 'May 2025 - DEC 2026',
     location: 'Remote',
     points: [
       '',
